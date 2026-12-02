@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: If you use this work, please cite the paper.
+title: On the most informative Boolean function under noise
+authors:
+  - given-names: Dimiter
+    family-names: Kramer
+    affiliation: DeepInfra
+  - given-names: Mert
+    family-names: Saglam
+    affiliation: DeepInfra
+license: CC-BY-4.0
+repository-code: https://github.com/deepinfra/courtade-kumar
+url: https://arxiv.org/abs/2611.05430
+doi: 10.48550/arXiv.2611.05430
+preferred-citation:
+  type: article
+  title: On the most informative Boolean function under noise
+  authors:
+    - given-names: Dimiter
+      family-names: Kramer
+      affiliation: DeepInfra
+    - given-names: Mert
+      family-names: Saglam
+      affiliation: DeepInfra
+  journal: arXiv preprint arXiv:2611.05430
+  year: 2026
+  month: 11
+  doi: 10.48550/arXiv.2611.05430
+  url: https://arxiv.org/abs/2611.05430
