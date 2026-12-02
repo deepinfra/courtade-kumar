@@ -40,3 +40,12 @@ randomized binary outputs.
 [binary-contraction]: https://github.com/openai/math/blob/main/preprints/Sharp-binary-information-contraction-on-the-discrete-cube-September-24-2026/main.pdf
 [induction]: https://github.com/deepinfra/courtade-kumar/tree/a07761c524720b09131ad5ff3a19567d50afd88b
 [fourier]: https://github.com/deepinfra/courtade-kumar/tree/1b7f2448a23702eecf7855f5ba6b7b13a44fce73
+
+## License
+
+© 2026 DeepInfra. Everything in this repository, on every branch and in every
+earlier commit, is licensed under [CC BY 4.0](LICENSE), the same license as the
+[arXiv version](https://arxiv.org/abs/2611.05430) of the paper.
+`slides/reveal/` is a modified copy of
+[reveal.js](https://github.com/hakimel/reveal.js) and keeps its
+[MIT license](slides/reveal/LICENSE).
